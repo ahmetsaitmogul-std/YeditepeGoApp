@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only used for the window before Compose draws; colors live in ui/theme. -->
+    <style name="Theme.YeditepeGo" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FFE4E7FB</item>
+    </style>
+</resources>

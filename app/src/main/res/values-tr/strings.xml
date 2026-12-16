@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Yeditepe GO</string>
+
+    <!-- Giriş (Figma 01, 02, 03) -->
+    <string name="campus_plant_map">KAMPÜS BİTKİ HARİTASI</string>
+    <string name="app_title">YEDITEPE GO</string>
+    <string name="find_every_plant">Kampüsteki her bitkiyi bul</string>
+    <string name="name">Ad</string>
+    <string name="email">E-posta</string>
+    <string name="password">Şifre</string>
+    <string name="sign_in">Giriş yap</string>
+    <string name="guest">Misafir</string>
+    <string name="forgot_my_password">Şifremi unuttum</string>
+    <string name="new_here">Yeni misin?</string>
+    <string name="create_an_account">Hesap oluştur</string>
+    <string name="create_account">Hesap oluştur</string>
+    <string name="sign_up">Kayıt ol</string>
+    <string name="already_have_account">Zaten hesabın var mı?</string>
+    <string name="forgot_password">Şifremi unuttum</string>
+    <string name="forgot_password_text">E-postanı yaz, şifreni sıfırlaman için sana bir bağlantı gönderelim.</string>
+    <string name="send_reset_link">Bağlantı gönder</string>
+    <string name="login_empty_fields">E-posta ve şifreni yaz.</string>
+    <string name="login_empty_email">Önce e-postanı yaz.</string>
+    <string name="login_not_school_email">Sadece Yeditepe e-postaları (yeditepe.edu.tr) giriş yapabilir.</string>
+    <string name="login_wrong_login">E-posta veya şifre yanlış.</string>
+    <string name="login_bad_email">Bu e-posta geçerli değil.</string>
+    <string name="login_email_used">Bu e-postanın zaten bir hesabı var.</string>
+    <string name="login_weak_password">Şifre en az 6 karakter olmalı.</string>
+    <string name="login_not_verified">Önce e-postanı doğrula: gönderdiğimiz bağlantıyı aç.</string>
+    <string name="login_too_many">Çok fazla deneme. Biraz bekleyip tekrar dene.</string>
+    <string name="login_no_internet">İnternet bağlantısı yok.</string>
+    <string name="login_unknown">Bir şeyler ters gitti. Tekrar dene.</string>
+    <string name="login_verify_sent">Sana bir bağlantı gönderdik. E-postanı doğrula, sonra giriş yap.</string>
+    <string name="login_reset_sent">Şifreni sıfırlaman için bir bağlantı gönderdik.</string>
+
+    <!-- Nasıl oynanır 1-3 -->
+    <string name="skip">Geç</string>
+    <string name="next">İleri</string>
+    <string name="lets_start">Hadi başlayalım</string>
+    <string name="onboarding_1_title">Bitkileri haritada bul</string>
+    <string name="onboarding_1_text">Ağaç simgeleri bulduğun bitkileri gösterir. Bitkiye yaklaştıkça radar koyulaşır.</string>
+    <string name="onboarding_2_title">Bitkiyi ya da etiketini tara</string>
+    <string name="onboarding_2_text">Kameranı bir bitkiye tut ya da Etiket\'e geçip etiketini tara.</string>
+    <string name="onboarding_3_title">Topla ve seviye atla</string>
+    <string name="onboarding_3_text">Bulduğun her bitki koleksiyonuna eklenir ve seviye atlamanı sağlar.</string>
+
+    <!-- Alt menü -->
+    <string name="tab_map">Harita</string>
+    <string name="tab_camera">Kamera</string>
+    <string name="tab_collection">Koleksiyon</string>
+
+    <!-- Harita (Figma 16) -->
+    <string name="campus_map">Kampüs haritası</string>
+    <string name="level_number">Seviye %1$d</string>
+    <string name="plant_radar">Bitki radarı</string>
+    <string name="you_are_here">Buradasın</string>
+    <string name="allow_location_title">Konum iznini ver</string>
+    <string name="allow_location_text">Yakınındaki bitkileri haritada göstermek için konumunu kullanırız.</string>
+    <string name="allow">İzin ver</string>
+    <string name="not_now">Şimdi değil</string>
+    <string name="close">Kapat</string>
+    <string name="back">Geri</string>
+
+    <!-- Kamera (Figma 05, 06, 07, 08, 17, 18) -->
+    <string name="mode_plant">Bitki</string>
+    <string name="mode_tag">Etiket</string>
+    <string name="gallery">Galeri</string>
+    <string name="take_photo">Fotoğraf çek</string>
+    <string name="allow_camera_title">Kamera iznini ver</string>
+    <string name="allow_camera_text">Bitkileri tanımak ve etiketlerini taramak için kamerana ihtiyacımız var.</string>
+    <string name="allow_photos_title">Fotoğraf iznini ver</string>
+    <string name="allow_photos_text">Bir bitkiyi tanımak için galerinden bir fotoğraf seç. Fotoğrafın nerede çekildiğine de bakarız.</string>
+    <string name="reading_tag">Etiket okunuyor…</string>
+    <string name="identifying">Bitki tanınıyor…</string>
+    <string name="not_recognized">Tanıyamadık</string>
+    <string name="not_recognized_plant">Biraz daha yaklaşıp tekrar dene ya da Etiket\'e geçip etiketini tara.</string>
+    <string name="not_recognized_tag">Biraz daha yaklaşıp tekrar dene ya da Bitki\'ye geçip bitkinin fotoğrafını çek.</string>
+    <string name="try_again">Tekrar dene</string>
+    <string name="no_internet">İnternet bağlantısı yok</string>
+    <string name="no_internet_detail">Bağlantını kontrol edip tekrar dene.</string>
+    <string name="something_went_wrong">Bir şeyler ters gitti</string>
+    <string name="try_again_detail">Lütfen tekrar dene.</string>
+    <string name="camera_error">Kamera hatası</string>
+    <string name="photo_failed">Fotoğraf çekilemedi.</string>
+    <string name="no_plantnet_key">Pl@ntNet anahtarı yok</string>
+    <string name="no_plantnet_key_detail">local.properties dosyasına PLANTNET_API_KEY ekleyip yeniden derle ya da Etiket\'i kullan.</string>
+    <string name="new_plant">YENİ BİTKİ</string>
+    <string name="already_found">ZATEN BULUNDU</string>
+    <string name="plants_found_of">%2$d bitkiden %1$d tanesi bulundu</string>
+    <string name="add_to_collection">Koleksiyona ekle</string>
+    <string name="see_collection">Koleksiyonu gör</string>
+    <string name="level_chip">SEVİYE %1$d</string>
+    <string name="continue_text">Devam et</string>
+
+    <!-- Koleksiyon (Figma 09, 10) -->
+    <string name="collection">Koleksiyon</string>
+    <string name="of_plants_found">/ %1$d bitki bulundu</string>
+    <string name="mystery_plant">Gizemli bitki</string>
+    <string name="keep_exploring">Keşfetmeye devam</string>
+
+    <!-- Profil (Figma 11, 12) -->
+    <string name="profile">Profil</string>
+    <string name="guest_explorer">Misafir kâşif</string>
+    <string name="plants_found">Bulunan bitki</string>
+    <string name="of_plants">%1$d bitkiden</string>
+    <string name="level">Seviye</string>
+    <string name="achievements">Başarımlar</string>
+    <string name="settings">Ayarlar</string>
+    <string name="edit_profile">Profili düzenle</string>
+    <string name="your_name">Adın</string>
+    <string name="choose_avatar">Avatarını seç</string>
+    <string name="save_changes">Değişiklikleri kaydet</string>
+
+    <!-- Başarımlar (Figma 13) -->
+    <string name="level_row_title">Seviye %1$d · %2$s</string>
+    <string name="find_n_plants">%1$d bitki bul</string>
+    <string name="find_every_plant_short">Her bitkiyi bul</string>
+    <string name="start_level">İlk seviyen</string>
+    <string name="level_1">Yaprak Gözcüsü</string>
+    <string name="level_1_desc">Gözcüler küçük şeyleri iyi görür. Herkesin yanından geçip gittiği yeşili görmeye başladın.</string>
+    <string name="level_2">Bitki Avcısı</string>
+    <string name="level_2_desc">Avcılar meraklarının peşinden gider.</string>
+    <string name="level_3">Yeşil Parmak</string>
+    <string name="level_3_desc">Yeşilin nerede yetiştiğini biliyorsun. Kampüs artık senin bahçen.</string>
+    <string name="level_4">Botanikçi</string>
+    <string name="level_4_desc">Latince adlar, yapraklar, kabuklar: ağaçları bir bakışta ayırt ediyorsun.</string>
+    <string name="level_5">Baş Bahçıvan</string>
+    <string name="level_5_desc">Kampüsteki her bitkiyi buldun. Hiçbir yeşil senden saklanamaz.</string>
+
+    <!-- Ayarlar (Figma 14) -->
+    <string name="vibration">Titreşim</string>
+    <string name="language">Dil</string>
+    <string name="log_out">Çıkış yap</string>
+    <string name="on">Açık</string>
+    <string name="off">Kapalı</string>
+
+    <!-- Bitki ikonları (Figma 15) -->
+    <string name="plant_icons">Bitki ikonları</string>
+    <string name="trait_native">Yerli</string>
+    <string name="trait_native_desc">Yerel bitki</string>
+    <string name="trait_shade">Gölge ağacı</string>
+    <string name="trait_shade_desc">Gölge verir</string>
+    <string name="trait_autumn">Sonbahar</string>
+    <string name="trait_autumn_desc">Sonbaharda renklenir</string>
+    <string name="trait_bird">Kuş dostu</string>
+    <string name="trait_bird_desc">Kuşları besler</string>
+    <string name="trait_bee">Arı dostu</string>
+    <string name="trait_bee_desc">Arıları besler</string>
+    <string name="trait_evergreen">Her dem yeşil</string>
+    <string name="trait_evergreen_desc">Hep yeşil kalır</string>
+    <string name="trait_fragrant">Kokulu</string>
+    <string name="trait_fragrant_desc">Güzel kokar</string>
+    <string name="trait_poisonous">Zehirli</string>
+    <string name="trait_poisonous_desc">Yenmez</string>
+    <string name="trait_edible">Yenebilir</string>
+    <string name="trait_edible_desc">Yemesi güvenli</string>
+
+    <!-- 40 bitki: Türkçe adı ve kısa yazı -->
+    <string name="plant_9_name">Huş</string>
+    <string name="plant_9_desc">Beyaz, kâğıt gibi kabuğuyla kolayca tanınır. İnce dalları aşağı sarkar ve rüzgârda salınır.</string>
+    <string name="plant_10_name">Kafkas Sarmaşığı</string>
+    <string name="plant_10_desc">Büyük, parlak yapraklı, her dem yeşil bir sarmaşık. Geç açan çiçekleri arıları besler ama meyveleri zehirlidir.</string>
+    <string name="plant_12_name">Lale Ağacı</string>
+    <string name="plant_12_desc">Yaprakları makasla kesilmiş gibi görünür, yeşil-turuncu çiçekleri laleye benzer.</string>
+    <string name="plant_14_name">Gürgen</string>
+    <string name="plant_14_desc">Damarlı, testere kenarlı yaprakları olan dayanıklı, yerli bir ağaç. Kuru yapraklarını kışın uzun süre tutar.</string>
+    <string name="plant_15_name">Karayemiş</string>
+    <string name="plant_15_desc">Parlak, her dem yeşil yaprakları ve ilkbaharda beyaz çiçek salkımları vardır. Olgun meyvesi yenir ama çekirdeği ve yaprağı zehirlidir.</string>
+    <string name="plant_16_name">Defne</string>
+    <string name="plant_16_desc">Yemeklerde kullanılan meşhur defne yaprağı. Bir yaprağı ezip koklayın.</string>
+    <string name="plant_17_name">Japon Akçaağacı</string>
+    <string name="plant_17_desc">El şeklindeki küçük yaprakları sonbaharda parlak kırmızıya döner.</string>
+    <string name="plant_18_name">Çoban Püskülü</string>
+    <string name="plant_18_desc">Dikenli, parlak yaprakları ve kışın kırmızı meyveleri vardır. Kuşlar meyvelerini sever ama insanlar için zehirlidir.</string>
+    <string name="plant_19_name">Himalaya Sediri</string>
+    <string name="plant_19_desc">Yumuşak, sarkık dal uçları ve uzun mavimsi yeşil iğneleri olan büyük bir sedir.</string>
+    <string name="plant_20_name">Abelya</string>
+    <string name="plant_20_desc">Yazdan sonbahara kadar küçük, güzel kokulu beyaz çiçeklerle kaplanan alçak bir çalı.</string>
+    <string name="plant_21_name">Manolya</string>
+    <string name="plant_21_desc">Limon kokulu kocaman beyaz çiçekleri ve alt yüzü pas rengi kalın yaprakları vardır.</string>
+    <string name="plant_22_name">At Kestanesi</string>
+    <string name="plant_22_desc">İlkbaharda mum şeklinde çiçek salkımları, sonbaharda parlak kahverengi tohumlar verir. Tohumları yenmez.</string>
+    <string name="plant_23_name">Gülibrişim</string>
+    <string name="plant_23_desc">Yazın pembe, ipeksi ponpon çiçekler açar. Yaprakları gece kapanır.</string>
+    <string name="plant_24_name">Ak Kavak</string>
+    <string name="plant_24_desc">Yapraklarının alt yüzü beyaz ve tüylüdür; rüzgârda ağaç gümüş gibi parlar.</string>
+    <string name="plant_25_name">Ginkgo</string>
+    <string name="plant_25_desc">Yelpaze şeklindeki yaprakları sonbaharda altın sarısına dönen yaşayan bir fosil.</string>
+    <string name="plant_26_name">Ihlamur</string>
+    <string name="plant_26_desc">Kalp şeklinde yaprakları ve ıhlamur çayı için kurutulan güzel kokulu çiçekleri vardır.</string>
+    <string name="plant_27_name">Kırmızı Meşe</string>
+    <string name="plant_27_desc">Sivri dilimli yaprakları sonbaharda koyu kırmızıya döner.</string>
+    <string name="plant_28_name">Sarıçam</string>
+    <string name="plant_28_desc">Gövdenin üst kısmındaki turuncu kabuğa ve ikili, kısa, kıvrık iğnelere bakın.</string>
+    <string name="plant_29_name">Çitlembik</string>
+    <string name="plant_29_desc">Düz gri kabuğu ve kuşların çok sevdiği küçük tatlı meyveleri vardır.</string>
+    <string name="plant_30_name">Avrupa Ladini</string>
+    <string name="plant_30_desc">Uzun, sarkan kozalaklı klasik yılbaşı ağacı.</string>
+    <string name="plant_31_name">Mavi Ladin</string>
+    <string name="plant_31_desc">Sert, batıcı ve gümüşi mavi renkli iğneleri vardır.</string>
+    <string name="plant_32_name">Dişbudak Yapraklı Akçaağaç</string>
+    <string name="plant_32_desc">Yaprakları 3-5 yaprakçığa bölünmüş bir akçaağaç; bu yüzden dişbudağa benzer.</string>
+    <string name="plant_33_name">Pırnal Meşesi</string>
+    <string name="plant_33_desc">Koyu, deri gibi yaprakları ve küçük palamutları olan her dem yeşil bir meşe.</string>
+    <string name="plant_34_name">Atlas Sediri</string>
+    <string name="plant_34_desc">Kuzey Afrika\'dan gelen, küçük demetler halinde kısa mavimsi iğneleri olan bir sedir.</string>
+    <string name="plant_35_name">Oya Ağacı</string>
+    <string name="plant_35_desc">Bütün yaz kırışık pembe çiçekler açar, kabuğu düzgündür ve soyulur.</string>
+    <string name="plant_36_name">Toros Sediri</string>
+    <string name="plant_36_desc">Toros Dağları\'nın sediri; dalları geniş ve düz katlar halinde uzanır.</string>
+    <string name="plant_37_name">Doğu Ladini</string>
+    <string name="plant_37_desc">Karadeniz dağlarından gelen, ladinler arasında en kısa iğnelere sahip tür.</string>
+    <string name="plant_38_name">Karaçam</string>
+    <string name="plant_38_desc">Uzun, koyu yeşil ikili iğneleri ve koyu kabuğu olan güçlü, yerli bir çam.</string>
+    <string name="plant_39_name">Kamelya</string>
+    <string name="plant_39_desc">Parlak yaprakları ve kış sonunda açan güle benzer büyük çiçekleri vardır.</string>
+    <string name="plant_40_name">Ova Akçaağacı</string>
+    <string name="plant_40_desc">Yuvarlak dilimli yaprakları sonbaharda tereyağı sarısına dönen küçük, yerli bir akçaağaç.</string>
+    <string name="plant_41_name">Sekoya</string>
+    <string name="plant_41_desc">Dünyanın en uzun ağaç türü; kabuğu yumuşak, süngerimsi ve kırmızıdır.</string>
+    <string name="plant_42_name">Porsuk</string>
+    <string name="plant_42_desc">Koyu, yassı iğneleri ve kırmızı meyve benzeri kozalakları vardır. Neredeyse her yeri zehirlidir.</string>
+    <string name="plant_43_name">Amber Ağacı</string>
+    <string name="plant_43_desc">Yıldız şeklindeki yaprakları kırmızı, turuncu ve mora döner; dikenli yuvarlak tohum topları vardır.</string>
+    <string name="plant_44_name">Nar</string>
+    <string name="plant_44_desc">Yazın parlak turuncu-kırmızı çiçekler, sonbaharda meşhur kırmızı meyvesini verir.</string>
+    <string name="plant_45_name">Bataklık Servisi</string>
+    <string name="plant_45_desc">Yumuşak iğneleri sonbaharda pas turuncusuna dönüp dökülen bir kozalaklı.</string>
+    <string name="plant_46_name">Salkım Söğüt</string>
+    <string name="plant_46_desc">Uzun dalları yeşil bir perde gibi yere kadar sarkar.</string>
+    <string name="plant_47_name">Kestane</string>
+    <string name="plant_47_desc">Uzun, testere kenarlı yaprakları ve içinde lezzetli kestaneler olan dikenli kabukları vardır.</string>
+    <string name="plant_48_name">Trabzon Hurması</string>
+    <string name="plant_48_desc">Yapraklar döküldükten sonra turuncu meyveleri çıplak dallarda kalır.</string>
+    <string name="plant_49_name">Zakkum</string>
+    <string name="plant_49_desc">Bütün yaz güzel pembe ve beyaz çiçekler açar ama her yeri çok zehirlidir.</string>
+    <string name="plant_50_name">İncir</string>
+    <string name="plant_50_desc">Büyük, pürüzlü yaprakları ve yaz sonunda tatlı incirleri vardır.</string>
+    <string name="map_north_up">Kuzey yukarı, tüm harita</string>
+    <string name="map_my_location">Konumum</string>
+    <!-- Buildings on the map -->
+    <string name="building_west_gate">Batı kapısı</string>
+    <string name="building_main_gate">Ana kapı</string>
+    <string name="building_pharmacy">Eczacılık, Tıp ve Mühendislik</string>
+    <string name="building_otag">Otag Futura</string>
+    <string name="building_rectorate">Rektörlük</string>
+    <string name="building_law">Hukuk ve İktisat</string>
+    <string name="building_social">Sosyal tesisler</string>
+    <string name="building_fine_arts">Güzel Sanatlar ve İletişim</string>
+    <string name="building_north_prep">Kuzey hazırlık binası</string>
+    <string name="building_guest_houses">K ve L misafirhaneleri</string>
+    <string name="building_west_dorms">Batı yurtları</string>
+    <string name="building_commercial">Bilgisayar ve Bilişim Bilimleri</string>
+    <string name="building_north_dorms">Kuzey yurtları</string>
+    <string name="building_h_block">Yurt H blok</string>
+    <!-- Galeri fotoğrafı: nerede çekildi? -->
+    <string name="photo_no_location_title">Fotoğrafın konumu bulunamadı</string>
+    <string name="photo_no_location_text">Bu fotoğrafta konum bilgisi yok, bu yüzden bitkinin yanında çekildiğini doğrulayamıyoruz. Yine de koleksiyonuna eklemek ister misin?</string>
+    <string name="photo_distance_title">Yaklaşık %1$s uzakta çekilmiş</string>
+    <string name="photo_distance_text">Fotoğrafın konum bilgisine göre bu bitkiye yaklaşık %1$s uzakta çekilmiş. Yine de koleksiyonuna eklemek ister misin?</string>
+    <string name="add_anyway">Yine de ekle</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="distance_metres">%1$d m</string>
+    <string name="distance_km">%1$s km</string>
+    <!-- Figma "19 bitki uygulamada yok" -->
+    <string name="plant_not_available">Bu bitki uygulamada yok</string>
+    <string name="plant_not_available_text">Yakında başka bir bitki bul ve onu tara.</string>
+    <string name="scan_another">Başka bitki tara</string>
+</resources>

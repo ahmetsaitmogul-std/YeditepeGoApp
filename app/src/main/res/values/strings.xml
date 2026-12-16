@@ -1,0 +1,269 @@
+<resources>
+    <string name="app_name">Yeditepe GO</string>
+
+    <!-- Login (Figma 01, 02, 03) -->
+    <string name="campus_plant_map">CAMPUS PLANT MAP</string>
+    <string name="app_title">YEDITEPE GO</string>
+    <string name="find_every_plant">Find every plant on campus</string>
+    <string name="name">Name</string>
+    <string name="email">E-mail</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="guest">Guest</string>
+    <string name="forgot_my_password">Forgot my password</string>
+    <string name="new_here">New here?</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="create_account">Create account</string>
+    <string name="sign_up">Sign up</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="forgot_password">Forgot password</string>
+    <string name="forgot_password_text">Enter your e-mail and we\'ll send you a link to reset your password.</string>
+    <string name="send_reset_link">Send reset link</string>
+    <string name="login_empty_fields">Enter your e-mail and password.</string>
+    <string name="login_empty_email">Enter your e-mail first.</string>
+    <string name="login_not_school_email">Only Yeditepe e-mails (yeditepe.edu.tr) can sign in.</string>
+    <string name="login_wrong_login">Wrong e-mail or password.</string>
+    <string name="login_bad_email">This e-mail is not valid.</string>
+    <string name="login_email_used">This e-mail already has an account.</string>
+    <string name="login_weak_password">The password needs at least 6 characters.</string>
+    <string name="login_not_verified">Verify your e-mail first: open the link we sent you.</string>
+    <string name="login_too_many">Too many tries. Wait a little and try again.</string>
+    <string name="login_no_internet">No internet connection.</string>
+    <string name="login_unknown">Something went wrong. Try again.</string>
+    <string name="login_verify_sent">We sent you a link. Verify your e-mail, then sign in.</string>
+    <string name="login_reset_sent">We sent you a link to reset your password.</string>
+
+    <!-- How to play (Figma Nasil oynanir 1-3) -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="lets_start">Let\'s start</string>
+    <string name="onboarding_1_title">Find plants on the map</string>
+    <string name="onboarding_1_text">Tree icons mark plants you found. The radar gets darker as you get closer to the plant.</string>
+    <string name="onboarding_2_title">Scan a plant or its tag</string>
+    <string name="onboarding_2_text">Point your camera at a plant, or switch to Tag and scan its tag.</string>
+    <string name="onboarding_3_title">Collect and level up</string>
+    <string name="onboarding_3_text">Every plant you find joins your collection and helps you level up.</string>
+
+    <!-- Bottom bar -->
+    <string name="tab_map">Map</string>
+    <string name="tab_camera">Camera</string>
+    <string name="tab_collection">Collection</string>
+
+    <!-- Map (Figma 16) -->
+    <string name="campus_map">Campus map</string>
+    <string name="level_number">Level %1$d</string>
+    <string name="plant_radar">Plant radar</string>
+    <string name="you_are_here">You are here</string>
+    <string name="allow_location_title">Allow location access</string>
+    <string name="allow_location_text">We use your location to show plants near you on the map.</string>
+    <string name="allow">Allow</string>
+    <string name="not_now">Not now</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+
+    <!-- Camera (Figma 05, 06, 07, 08, 17, 18) -->
+    <string name="mode_plant">Plant</string>
+    <string name="mode_tag">Tag</string>
+    <string name="gallery">Gallery</string>
+    <string name="take_photo">Take photo</string>
+    <string name="allow_camera_title">Allow camera access</string>
+    <string name="allow_camera_text">We need your camera to identify plants and scan their tags.</string>
+    <string name="allow_photos_title">Allow photo access</string>
+    <string name="allow_photos_text">Pick a photo from your gallery to identify a plant. We also check where the photo was taken.</string>
+    <string name="reading_tag">Reading the tag…</string>
+    <string name="identifying">Identifying the plant…</string>
+    <string name="not_recognized">We couldn\'t recognize it</string>
+    <string name="not_recognized_plant">Try again a little closer, or switch to Tag and scan its label.</string>
+    <string name="not_recognized_tag">Try again a little closer, or switch to Plant and take a photo of the plant.</string>
+    <string name="try_again">Try again</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="no_internet_detail">Check your connection and try again.</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="try_again_detail">Please try again.</string>
+    <string name="camera_error">Camera error</string>
+    <string name="photo_failed">The photo could not be taken.</string>
+    <string name="no_plantnet_key">No Pl@ntNet key</string>
+    <string name="no_plantnet_key_detail">Add PLANTNET_API_KEY to local.properties and build again, or use Tag.</string>
+    <string name="new_plant">NEW PLANT</string>
+    <string name="already_found">ALREADY FOUND</string>
+    <string name="plants_found_of">%1$d of %2$d plants found</string>
+    <string name="add_to_collection">Add to collection</string>
+    <string name="see_collection">See collection</string>
+    <string name="level_chip">LEVEL %1$d</string>
+    <string name="continue_text">Continue</string>
+
+    <!-- Collection (Figma 09, 10) -->
+    <string name="collection">Collection</string>
+    <string name="of_plants_found">of %1$d plants found</string>
+    <string name="mystery_plant">Mystery plant</string>
+    <string name="keep_exploring">Keep exploring</string>
+
+    <!-- Profile (Figma 11, 12) -->
+    <string name="profile">Profile</string>
+    <string name="guest_explorer">Guest explorer</string>
+    <string name="plants_found">Plants found</string>
+    <string name="of_plants">Of %1$d plants</string>
+    <string name="level">Level</string>
+    <string name="achievements">Achievements</string>
+    <string name="settings">Settings</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="your_name">Your Name</string>
+    <string name="choose_avatar">Choose your avatar</string>
+    <string name="save_changes">Save changes</string>
+
+    <!-- Achievements (Figma 13) -->
+    <string name="level_row_title">Level %1$d · %2$s</string>
+    <string name="find_n_plants">Find %1$d plants</string>
+    <string name="find_every_plant_short">Find every plant</string>
+    <string name="start_level">Your first level</string>
+    <string name="level_1">Leaf Spotter</string>
+    <string name="level_1_desc">Spotters have a good eye for little things. You\'ve started seeing the green that everyone else walks past.</string>
+    <string name="level_2">Plant Seeker</string>
+    <string name="level_2_desc">Seekers follow their curiosity.</string>
+    <string name="level_3">Green Thumb</string>
+    <string name="level_3_desc">You know where the green things grow. The campus is your garden now.</string>
+    <string name="level_4">Botanist</string>
+    <string name="level_4_desc">Latin names, leaves and bark: you can tell the trees apart at a glance.</string>
+    <string name="level_5">Head Gardener</string>
+    <string name="level_5_desc">You found every plant on campus. Nothing green can hide from you.</string>
+
+    <!-- Settings (Figma 14) -->
+    <string name="vibration">Vibration</string>
+    <string name="language">Language</string>
+    <string name="log_out">Log out</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+
+    <!-- Plant icons (Figma 15) -->
+    <string name="plant_icons">Plant icons</string>
+    <string name="trait_native">Native</string>
+    <string name="trait_native_desc">Local plants</string>
+    <string name="trait_shade">Shade tree</string>
+    <string name="trait_shade_desc">Gives shade</string>
+    <string name="trait_autumn">Autumn</string>
+    <string name="trait_autumn_desc">Fall colour</string>
+    <string name="trait_bird">Bird friendly</string>
+    <string name="trait_bird_desc">Feeds birds</string>
+    <string name="trait_bee">Bee friendly</string>
+    <string name="trait_bee_desc">Feeds bees</string>
+    <string name="trait_evergreen">Evergreen</string>
+    <string name="trait_evergreen_desc">Stays green</string>
+    <string name="trait_fragrant">Fragrant</string>
+    <string name="trait_fragrant_desc">Has a scent</string>
+    <string name="trait_poisonous">Poisonous</string>
+    <string name="trait_poisonous_desc">Do not eat</string>
+    <string name="trait_edible">Edible</string>
+    <string name="trait_edible_desc">Safe to eat</string>
+
+    <!-- The 40 plants: common name and short text -->
+    <string name="plant_9_name">Silver birch</string>
+    <string name="plant_9_desc">Easy to spot by its white, papery bark. Its thin branches hang down and sway in the wind.</string>
+    <string name="plant_10_name">Persian ivy</string>
+    <string name="plant_10_desc">An evergreen climber with big, glossy leaves. Its late flowers feed bees, but its berries are poisonous.</string>
+    <string name="plant_12_name">Tulip tree</string>
+    <string name="plant_12_desc">Its leaves look like they were cut with scissors, and its green-orange flowers look like tulips.</string>
+    <string name="plant_14_name">Hornbeam</string>
+    <string name="plant_14_desc">A tough native tree with ribbed, saw-edged leaves. It keeps its dry leaves for a long time in winter.</string>
+    <string name="plant_15_name">Cherry laurel</string>
+    <string name="plant_15_desc">Shiny evergreen leaves and white flower spikes in spring. The ripe fruit is eaten, but the seeds and leaves are poisonous.</string>
+    <string name="plant_16_name">Bay laurel</string>
+    <string name="plant_16_desc">The famous bay leaf used in cooking. Crush a leaf and smell it.</string>
+    <string name="plant_17_name">Japanese maple</string>
+    <string name="plant_17_desc">Small hand-shaped leaves that turn bright red in autumn.</string>
+    <string name="plant_18_name">Holly</string>
+    <string name="plant_18_desc">Spiky, glossy leaves and red berries in winter. Birds love the berries, but they are poisonous for people.</string>
+    <string name="plant_19_name">Deodar cedar</string>
+    <string name="plant_19_desc">A big cedar with soft, drooping branch tips and long blue-green needles.</string>
+    <string name="plant_20_name">Glossy abelia</string>
+    <string name="plant_20_desc">A low shrub covered in small, sweet-smelling white flowers from summer to autumn.</string>
+    <string name="plant_21_name">Southern magnolia</string>
+    <string name="plant_21_desc">Huge white flowers with a lemony scent, and thick leaves with rusty brown backs.</string>
+    <string name="plant_22_name">Horse chestnut</string>
+    <string name="plant_22_desc">Candle-shaped flower clusters in spring and shiny brown nuts in autumn. Do not eat the nuts.</string>
+    <string name="plant_23_name">Silk tree</string>
+    <string name="plant_23_desc">Pink, silky pom-pom flowers in summer. Its leaves fold up at night.</string>
+    <string name="plant_24_name">White poplar</string>
+    <string name="plant_24_desc">Its leaves are white and fuzzy underneath, so the tree flashes silver in the wind.</string>
+    <string name="plant_25_name">Ginkgo</string>
+    <string name="plant_25_desc">A living fossil with fan-shaped leaves that turn golden yellow in autumn.</string>
+    <string name="plant_26_name">Small-leaved lime</string>
+    <string name="plant_26_desc">Heart-shaped leaves and sweet-smelling summer flowers that are dried for linden tea.</string>
+    <string name="plant_27_name">Red oak</string>
+    <string name="plant_27_desc">Pointy-lobed leaves that turn deep red in autumn.</string>
+    <string name="plant_28_name">Scots pine</string>
+    <string name="plant_28_desc">Look for the orange bark high on the trunk and short, twisted needles in pairs.</string>
+    <string name="plant_29_name">Nettle tree</string>
+    <string name="plant_29_desc">Smooth grey bark and small sweet berries that birds love.</string>
+    <string name="plant_30_name">Norway spruce</string>
+    <string name="plant_30_desc">The classic Christmas tree, with long hanging cones.</string>
+    <string name="plant_31_name">Blue spruce</string>
+    <string name="plant_31_desc">Stiff, sharp needles with a silvery blue colour.</string>
+    <string name="plant_32_name">Box elder</string>
+    <string name="plant_32_desc">A maple whose leaves are split into 3 to 5 leaflets, so it looks more like an ash.</string>
+    <string name="plant_33_name">Holm oak</string>
+    <string name="plant_33_desc">An evergreen oak with dark, leathery leaves and small acorns.</string>
+    <string name="plant_34_name">Atlas cedar</string>
+    <string name="plant_34_desc">A cedar from North Africa with short blue-green needles in little tufts.</string>
+    <string name="plant_35_name">Crape myrtle</string>
+    <string name="plant_35_desc">Crinkled pink flowers all summer and smooth, peeling bark.</string>
+    <string name="plant_36_name">Cedar of Lebanon</string>
+    <string name="plant_36_desc">Turkey\'s own cedar from the Taurus Mountains, with wide, flat layers of branches.</string>
+    <string name="plant_37_name">Oriental spruce</string>
+    <string name="plant_37_desc">A spruce from the Black Sea mountains with the shortest needles of all spruces.</string>
+    <string name="plant_38_name">Black pine</string>
+    <string name="plant_38_desc">A strong native pine with long, dark green needles in pairs and dark bark.</string>
+    <string name="plant_39_name">Camellia</string>
+    <string name="plant_39_desc">Glossy leaves and big rose-like flowers in late winter.</string>
+    <string name="plant_40_name">Field maple</string>
+    <string name="plant_40_desc">A small native maple with rounded leaves that turn butter yellow in autumn.</string>
+    <string name="plant_41_name">Coast redwood</string>
+    <string name="plant_41_desc">The tallest tree species on Earth, with soft, spongy red bark.</string>
+    <string name="plant_42_name">Yew</string>
+    <string name="plant_42_desc">Dark, flat needles and red berry-like cones. Almost every part is poisonous.</string>
+    <string name="plant_43_name">Sweetgum</string>
+    <string name="plant_43_desc">Star-shaped leaves that turn red, orange and purple, and spiky round seed balls.</string>
+    <string name="plant_44_name">Pomegranate</string>
+    <string name="plant_44_desc">Bright orange-red flowers in summer and the famous red fruit in autumn.</string>
+    <string name="plant_45_name">Bald cypress</string>
+    <string name="plant_45_desc">A conifer that drops its soft needles in autumn after they turn rusty orange.</string>
+    <string name="plant_46_name">Weeping willow</string>
+    <string name="plant_46_desc">Long branches hang down to the ground like a green curtain.</string>
+    <string name="plant_47_name">Sweet chestnut</string>
+    <string name="plant_47_desc">Long saw-edged leaves and spiky husks with tasty chestnuts inside.</string>
+    <string name="plant_48_name">Persimmon</string>
+    <string name="plant_48_desc">Orange fruits stay on the bare branches after the leaves fall.</string>
+    <string name="plant_49_name">Oleander</string>
+    <string name="plant_49_desc">Pretty pink and white flowers all summer, but every part of it is very poisonous.</string>
+    <string name="plant_50_name">Fig</string>
+    <string name="plant_50_desc">Big rough leaves and sweet figs in late summer.</string>
+    <string name="map_north_up">North up, whole map</string>
+    <string name="map_my_location">My location</string>
+    <!-- Buildings on the map -->
+    <string name="building_west_gate">West gate</string>
+    <string name="building_main_gate">Main gate</string>
+    <string name="building_pharmacy">Pharmacy, Medicine &amp; Engineering</string>
+    <string name="building_otag">Otag Futura</string>
+    <string name="building_rectorate">Rectorate</string>
+    <string name="building_law">Law &amp; Economics</string>
+    <string name="building_social">Social facilities</string>
+    <string name="building_fine_arts">Fine Arts &amp; Communication</string>
+    <string name="building_north_prep">North prep building</string>
+    <string name="building_guest_houses">Guest houses K &amp; L</string>
+    <string name="building_west_dorms">West dormitories</string>
+    <string name="building_commercial">Computer &amp; Information Sciences</string>
+    <string name="building_north_dorms">North dormitories</string>
+    <string name="building_h_block">Dormitory H block</string>
+    <!-- Gallery photo: where was it taken? -->
+    <string name="photo_no_location_title">No location in this photo</string>
+    <string name="photo_no_location_text">This photo has no location info, so we can\'t check that it was taken next to the plant. Do you still want to add it to your collection?</string>
+    <string name="photo_distance_title">Taken about %1$s away</string>
+    <string name="photo_distance_text">The photo\'s location info says it was taken about %1$s from this plant. Do you still want to add it to your collection?</string>
+    <string name="add_anyway">Add anyway</string>
+    <string name="cancel">Cancel</string>
+    <string name="distance_metres">%1$d m</string>
+    <string name="distance_km">%1$s km</string>
+    <!-- Figma "19 bitki uygulamada yok": Pl@ntNet knows the plant, but it is not one of our 40 -->
+    <string name="plant_not_available">This plant isn\'t available</string>
+    <string name="plant_not_available_text">Look for another plant nearby and scan that one instead.</string>
+    <string name="scan_another">Scan another</string>
+</resources>

@@ -1,0 +1,31 @@
+package com.yeditepe.go.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Background = Color(0xFFE4E7FB)
+val White = Color(0xFFFFFFFF)
+val Pink = Color(0xFFE8638E)
+val DarkPink = Color(0xFFB8476C)
+val LightPink = Color(0xFFFDE3EC)
+val Blue = Color(0xFF909BE6)
+val DarkBlue = Color(0xFF6E79C4)
+val PaleBlue = Color(0xFFE6E9FB)
+val LightBlue = Color(0xFFC3CAF0)
+val LockedCard = Color(0xFFEEF0F9)
+val Divider = Color(0xFFEDF0FA)
+val Charcoal = Color(0xFF2D2E33)
+val GreyText = Color(0xFF6F717A)
+val GreyTextLocked = Color(0xFF7F8189)
+val GreyTextStrong = Color(0xFF5F616A)
+val ButtonBorder = Color(0xFFE4E2DC)
+val Matcha = Color(0xFFBFD98F)
+val CameraBackground = Color(0xFF3A3B40)
+val ChipTrack = Color(0xFF585A63)
+val Scrim = Color(0x802D2E33)
+val CelebrationBackground = Color(0xF22D2E33)
+
+val MatchaDark = Color(0xFF8FB05B)
+val MatchaLight = Color(0xFFE7F3D5)
+val MatchaDeep = Color(0xFF55712F)
+val BlueDark = Color(0xFF6F7CD0)
+val BlueDeep = Color(0xFF4A56A8)

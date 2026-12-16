@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New plant screen: white shape behind the plant drawing (Figma "beyaz zemin"). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="330.0dp"
+    android:height="310.0dp"
+    android:viewportWidth="330.0"
+    android:viewportHeight="310.0">
+    <path android:fillColor="#FFFFFF" android:pathData="M160.022 0.177426C262.009 -3.81968 330 60.134 330 150.069C330 249.996 262.009 311.952 168.021 309.953C66.0344 307.955 -1.95678 245.999 0.0429571 156.065C2.0427 60.134 62.0349 4.17453 160.022 0.177426Z" />
+</vector>
